@@ -42,6 +42,7 @@
 [Bb]uild/
 [Bb]uild-*/
 cmake-build-*/
+out/
 
 # CMake generated files
 CMakeFiles/
@@ -51,11 +52,15 @@ Makefile
 install_manifest.txt
 compile_commands.json
 
+# IDE settings
+.idea/
+
 # Temporary files
 *.tmp
 *.log
 *.bak
 *.swp
+*.dump
 
 # vcpkg
 vcpkg_installed/
@@ -66,3 +71,16 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# PostgreSQL data
+pgdata/
+
+# Generated report files
+report_*.txt
+report_*.csv
+settlement_table.txt
+settlement_table.csv
+
+# Windows system files
+Thumbs.db
+Desktop.ini
